@@ -16,3 +16,7 @@
 - [x] Add page and visual-style inputs with AI-generated palettes and 3D design directions.
 - [x] Connect AI Gateway securely and handle loading and failures.
 - [x] Verify real suggestions, mobile layout, and tests.
+
+# D T 3D artwork
+- [x] Replace the shared abstract sculptures with ivory and champagne 3D D T lettering.
+- [x] Verify all pages, desktop/mobile framing, and reduced motion.

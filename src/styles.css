@@ -82,6 +82,7 @@
   --sculpture-teal: oklch(0.74 0.13 183);
   --sculpture-coral: oklch(0.72 0.14 30);
   --sculpture-blue: oklch(0.66 0.15 253);
+  --monogram-edge: oklch(0.38 0.012 78);
   --shadow-sculpture: 0 24px 60px oklch(0 0 0 / 35%);
   --radius: 0.625rem;
   --background: oklch(0.17 0 0);
@@ -152,7 +153,8 @@
 /* Unframed sculptural stages share the editorial page grid. */
 .sculpture-stage { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 .sculpture-stage canvas { width: 100%; height: 100%; display: block; }
-.sculpture-fallback { width: 150px; height: 150px; margin: 50px auto; border: 24px solid var(--sculpture-teal); transform: rotate(35deg); box-shadow: var(--shadow-sculpture); }
+.sculpture-fallback { width: fit-content; margin: 50px auto; font-family: var(--font-display); font-size: 100px; color: var(--foreground); text-shadow: 4px 4px var(--monogram-edge); }
+.sculpture-fallback span { color: var(--primary); }
 .editorial-section { position: relative; isolation: isolate; overflow: hidden; }
 .editorial-heading { position: relative; min-height: 370px; display: flex; flex-direction: column; justify-content: center; padding-top: 32px; padding-bottom: 48px; }
 .editorial-heading h1 { max-width: 650px; }
