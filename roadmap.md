@@ -6,3 +6,8 @@
 - [x] Move About, Skills, Experience, Education and Contact to their own pages.
 - [x] Share navigation and footer, and update homepage links.
 - [x] Verify all pages, direct visits and desktop/mobile navigation.
+
+# Premium 3D redesign
+- [x] Add coordinated colorful 3D sculptures to every page.
+- [x] Refine the page layouts and preserve CV content and navigation.
+- [x] Verify all scenes, motion, desktop/mobile layouts and routing.

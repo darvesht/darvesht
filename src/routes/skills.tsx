@@ -23,9 +23,9 @@ const skills = [
 function SkillsPage() {
   return (
         <Section id="skills" eyebrow="02 — Skills" title="Core expertise">
-          <div className="grid gap-px overflow-hidden border border-border bg-border sm:grid-cols-2">
+          <div className="skill-grid grid grid-cols-1 gap-6 sm:grid-cols-2">
             {skills.map((g) => (
-              <div key={g.title} className="bg-background p-8 transition-colors hover:bg-card">
+              <div key={g.title} className="border-b border-border bg-card/40 p-6 transition-colors hover:bg-card sm:p-8">
                 <h3 className="font-display text-2xl">{g.title}</h3>
                 <ul className="mt-5 flex flex-wrap gap-x-2 gap-y-3">
                   {g.items.map((i) => (

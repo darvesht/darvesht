@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
+import { Sculpture } from "@/components/portfolio/sculpture";
 import portrait from "@/assets/darvesh_portrait.png.asset.json";
 
 export const Route = createFileRoute("/")({
@@ -25,9 +26,10 @@ const stats = [
 
 function Index() {
   return (
-        <section aria-label="Darvesh T portfolio" className="relative overflow-hidden">
-          <div className="mx-auto grid max-w-7xl grid-cols-1 items-end gap-10 px-6 pb-16 pt-6 lg:grid-cols-12 lg:px-10 lg:pb-24">
-            <div className="relative z-10 min-w-0 lg:col-span-6 lg:pb-16 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-8 duration-1000">
+        <section aria-label="Darvesh T portfolio" className="home-portfolio relative overflow-hidden border-t border-border">
+          <Sculpture kind="home" className="home-sculpture" />
+          <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-6 pb-16 pt-6 lg:grid-cols-12 lg:px-10 lg:pb-24">
+            <div className="relative z-10 min-w-0 lg:col-span-7 lg:pb-16 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-8 duration-1000">
               <p className="mb-10 flex items-center gap-4 text-[11px] uppercase tracking-[0.4em] text-muted-foreground">
                 <span className="h-px w-12 bg-primary" /> Lakshadweep · India
               </p>
@@ -48,23 +50,23 @@ function Index() {
               <dl className="mt-12 grid grid-cols-3 gap-4 lg:mt-16 lg:gap-8">
                 {stats.map((s) => (
                   <div key={s.label}>
-                    <dt className="font-display text-3xl">{s.value}</dt>
+                    <dt className="font-display text-3xl text-sculpture-teal">{s.value}</dt>
                     <dd className="mt-1 break-words text-[11px] uppercase tracking-normal text-muted-foreground sm:tracking-[0.1em]">{s.label}</dd>
                   </div>
                 ))}
               </dl>
             </div>
 
-            <figure className="relative min-w-0 lg:col-span-6 motion-safe:animate-in motion-safe:fade-in duration-1000">
+            <figure className="relative min-w-0 lg:col-span-5 lg:mr-12 motion-safe:animate-in motion-safe:fade-in duration-1000">
               <div className="absolute -right-6 -top-6 hidden h-40 w-40 border-r border-t border-primary/60 lg:block" aria-hidden />
-              <div className="relative aspect-[4/5] overflow-hidden bg-card">
+              <div className="portrait-surface relative aspect-[4/5] overflow-hidden bg-card">
                 <img
                   src={portrait.url}
                   alt="Portrait of Darvesh T in a black suit"
                   width={1020}
                   height={816}
                   fetchPriority="high"
-                  className="h-full w-full scale-105 object-cover object-[50%_15%] grayscale-[35%] contrast-110 transition-transform duration-[2000ms] hover:scale-100"
+                  className="h-full w-full scale-105 object-cover object-[50%_15%] contrast-105 transition-transform duration-[2000ms] hover:scale-100"
                 />
               </div>
               <figcaption className="mt-5 flex justify-between text-[11px] uppercase tracking-[0.3em] text-muted-foreground">

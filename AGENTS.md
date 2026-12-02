@@ -36,3 +36,5 @@ use the editor.
 - Keep the same semantic palette in both color modes and respect reduced-motion preferences; this preserves the chosen visual identity and accessible interactions.
 
 - Keep portfolio sections in separate leaf routes with page-specific metadata; share navigation and footer around the root Outlet so every page stays navigable.
+
+- Load Three.js and its environment inside the sculptural component effect; read scene colors from CSS tokens and dispose GPU resources on unmount to keep SSR safe and page transitions lightweight.
