@@ -25,11 +25,11 @@ function SkillsPage() {
         <Section id="skills" eyebrow="02 — Skills" title="Core expertise">
           <div className="skill-grid grid grid-cols-1 gap-6 sm:grid-cols-2">
             {skills.map((g) => (
-              <div key={g.title} className="min-w-0 border-b border-border py-6 sm:py-8">
-                <h3 className="font-display text-3xl">{g.title}</h3>
-                <ul className="mt-5 grid grid-cols-1 gap-x-8 sm:grid-cols-2">
+              <div key={g.title} className="border-b border-border bg-card/40 p-6 transition-colors hover:bg-card sm:p-8">
+                <h3 className="font-display text-2xl">{g.title}</h3>
+                <ul className="mt-5 flex flex-wrap gap-x-2 gap-y-3">
                   {g.items.map((i) => (
-                    <li key={i} className="min-w-0 border-b border-border py-3 text-base leading-relaxed text-foreground/80">{i}</li>
+                    <li key={i} className="border-b border-border pb-1 pr-4 text-sm text-foreground/80">{i}</li>
                   ))}
                 </ul>
               </div>

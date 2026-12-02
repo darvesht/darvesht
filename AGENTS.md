@@ -36,5 +36,8 @@ use the editor.
 - Keep the same semantic palette in both color modes and respect reduced-motion preferences; this preserves the chosen visual identity and accessible interactions.
 
 - Keep portfolio sections in separate leaf routes with page-specific metadata; share navigation and footer around the root Outlet so every page stays navigable.
-- Use one shared medium content width for the menu, homepage and every section page, and re-scale type to that column; this keeps each page readable without stretching lines across the screen.
-- Keep the shared editorial section filling the available desktop height with natural-height mobile layouts; this avoids tiny content islands while preserving readable scrolling on phones.
+
+- Load Three.js and its environment inside the sculptural component effect; read scene colors from CSS tokens and dispose GPU resources on unmount to keep SSR safe and page transitions lightweight.
+
+- Keep the visitor design advisor as a public, validated server function that consumes AI Gateway streaming to completion and returns schema-checked suggestions without mutating portfolio content; this allows visitors to explore concepts without exposing credentials or changing the site.
+- Render generated palette values only as validated runtime CSS tokens; this allows personalized swatches without injecting model-provided styling or markup.
