@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
-import { Sculpture } from "@/components/portfolio/sculpture";
 import portrait from "@/assets/darvesh_portrait.png.asset.json";
 
 export const Route = createFileRoute("/")({
@@ -27,7 +26,6 @@ const stats = [
 function Index() {
   return (
         <section aria-label="Darvesh T portfolio" className="home-portfolio relative overflow-hidden border-t border-border">
-          <Sculpture kind="home" className="home-sculpture" />
           <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-6 pb-16 pt-6 lg:grid-cols-12 lg:px-10 lg:pb-24">
             <div className="relative z-10 min-w-0 lg:col-span-7 lg:pb-16 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-8 duration-1000">
               <p className="mb-10 flex items-center gap-4 text-[11px] uppercase tracking-[0.4em] text-muted-foreground">

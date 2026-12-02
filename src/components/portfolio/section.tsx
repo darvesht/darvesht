@@ -1,10 +1,10 @@
 import type { ReactNode } from "react";
-import { Sculpture, type SculptureKind } from "./sculpture";
 
-export function Section({ id, eyebrow, title, children }: { id: SculptureKind; eyebrow: string; title: string; children: ReactNode }) {
+export type SectionId = "about" | "skills" | "experience" | "education" | "contact";
+
+export function Section({ id, eyebrow, title, children }: { id: SectionId; eyebrow: string; title: string; children: ReactNode }) {
   return (
     <section id={id} data-page={id} className="editorial-section border-t border-border">
-      <Sculpture kind={id} />
       <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
         <div className="editorial-heading">
           <p className="eyebrow flex items-center gap-4 text-[11px] uppercase tracking-[0.3em]"><span className="h-px w-10 shrink-0" />{eyebrow}</p>

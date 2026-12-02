@@ -154,9 +154,8 @@
 .sculpture-stage canvas { width: 100%; height: 100%; display: block; }
 .sculpture-fallback { width: 150px; height: 150px; margin: 50px auto; border: 24px solid var(--sculpture-teal); transform: rotate(35deg); box-shadow: var(--shadow-sculpture); }
 .editorial-section { position: relative; isolation: isolate; overflow: hidden; }
-.editorial-heading { position: relative; min-height: 370px; display: flex; flex-direction: column; justify-content: center; padding-top: 32px; padding-bottom: 48px; }
+.editorial-heading { position: relative; min-height: 260px; display: flex; flex-direction: column; justify-content: center; padding-top: 32px; padding-bottom: 48px; }
 .editorial-heading h1 { max-width: 650px; }
-.editorial-section > .sculpture-stage { height: 420px; }
 .editorial-content { position: relative; border-top: 1px solid var(--border); padding-top: 40px; padding-bottom: 72px; }
 .editorial-content > div > *, .editorial-content > ol > li, .editorial-content > div > ul > li { min-width: 0; }
 .editorial-section[data-page="about"] { --page-accent: var(--sculpture-teal); }
@@ -172,21 +171,14 @@
 .skill-grid > div:nth-child(4) { border-top: 2px solid var(--primary); }
 .portrait-surface { transform: perspective(1200px) rotateY(-7deg) rotateX(2deg); box-shadow: var(--shadow-sculpture); transition: transform 800ms ease; border-bottom: 3px solid var(--sculpture-teal); }
 .portrait-surface:hover { transform: perspective(1200px) rotateY(0) rotateX(0); }
-.home-sculpture { top: auto; bottom: 0; height: 300px; }
-.home-portfolio { padding-bottom: 300px; }
-.advisor-heading { min-height: 330px; }
+.advisor-heading { min-height: 260px; }
 .advisor-swatch { background-color: var(--palette-color, var(--secondary)); }
 @media (max-width: 767px) {
-  .advisor-heading { padding-top: 240px; }
-  .advisor-heading > .sculpture-stage { height: 240px; }
 }
 @media (max-width: 767px) {
-  .editorial-section > .sculpture-stage { height: 270px; }
-  .editorial-heading { padding-top: 270px; padding-bottom: 32px; min-height: 0; }
+  .editorial-heading { padding-top: 40px; padding-bottom: 32px; min-height: 0; }
   .editorial-heading h1 { font-size: 36px; }
   .editorial-content { padding-top: 28px; padding-bottom: 48px; }
-  .home-sculpture { top: 0; bottom: auto; height: 250px; }
-  .home-portfolio { padding-top: 250px; padding-bottom: 0; }
   .portrait-surface { transform: none; }
 }
 @media (prefers-reduced-motion: reduce) {
