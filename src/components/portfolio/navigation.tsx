@@ -12,7 +12,7 @@ const pages = [
 
 export function PortfolioNavigation() {
   return (
-    <header className="mx-auto flex w-full max-w-7xl flex-wrap items-center justify-between gap-6 px-6 py-6 lg:px-10">
+    <header className="mx-auto flex w-full max-w-[var(--content-width)] flex-wrap items-center justify-between gap-6 px-6 py-6 lg:px-10">
       <Button asChild variant="ghost" className="h-11 rounded-none px-0 font-display text-2xl hover:bg-transparent hover:text-primary">
         <Link to="/" aria-label="Darvesh T home">Darvesh <span className="italic text-primary">T.</span></Link>
       </Button>

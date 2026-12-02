@@ -23,7 +23,7 @@ function ContactPage() {
               { label: "Phone", value: "+91 9188559712", href: "tel:+919188559712" },
               { label: "Location", value: "Lakshadweep, India" },
             ].map((c) => (
-              <div key={c.label} className="min-w-0 border-t border-border py-8 lg:grid lg:grid-cols-[240px_minmax(0,1fr)] lg:items-center">
+              <div key={c.label} className="min-w-0 border-t border-border py-8 lg:grid lg:grid-cols-[150px_minmax(0,1fr)] lg:items-center">
                 <p className="text-xs uppercase tracking-[0.25em] text-primary">{c.label}</p>
                 {c.href ? (
                   <a href={c.href} className="mt-3 block break-words font-display text-2xl hover:text-primary">{c.value}</a>

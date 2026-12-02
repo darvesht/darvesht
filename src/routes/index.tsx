@@ -26,7 +26,7 @@ const stats = [
 function Index() {
   return (
         <section aria-label="Darvesh T portfolio" className="relative overflow-hidden border-t border-border">
-          <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-6 pb-16 pt-6 lg:grid-cols-12 lg:px-10 lg:pb-24">
+          <div className="mx-auto grid max-w-[var(--content-width)] grid-cols-1 items-center gap-10 px-6 pb-16 pt-6 lg:grid-cols-12 lg:px-10 lg:pb-24">
             <div className="relative z-10 min-w-0 lg:col-span-7 lg:pb-16 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-8 duration-1000">
               <p className="mb-10 flex items-center gap-4 text-[11px] uppercase tracking-[0.4em] text-muted-foreground">
                 <span className="h-px w-12 bg-primary" /> Lakshadweep · India
