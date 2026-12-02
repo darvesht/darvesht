@@ -43,6 +43,7 @@
   --color-sculpture-coral: var(--sculpture-coral);
   --color-sculpture-blue: var(--sculpture-blue);
   --color-background: var(--background);
+  --color-background-deep: var(--background-deep);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
@@ -79,30 +80,32 @@
 
 :root {
   color-scheme: dark;
-  --sculpture-teal: oklch(0.74 0.13 183);
-  --sculpture-coral: oklch(0.72 0.14 30);
-  --sculpture-blue: oklch(0.66 0.15 253);
-  --shadow-sculpture: 0 24px 60px oklch(0 0 0 / 35%);
+  --sculpture-teal: oklch(0.6812 0.0904 159.64);
+  --sculpture-coral: oklch(0.6993 0.0998 45.29);
+  --sculpture-blue: oklch(0.7028 0.0905 260.74);
+  --shadow-sculpture: 0 24px 60px oklch(0.07 0.015 265 / 60%);
   --radius: 0.625rem;
-  --background: oklch(0.17 0 0);
-  --foreground: oklch(0.95 0.008 85);
-  --card: oklch(0.25 0 0);
-  --card-foreground: oklch(0.95 0.008 85);
-  --popover: oklch(0.25 0 0);
-  --popover-foreground: oklch(0.95 0.008 85);
-  --primary: oklch(0.72 0.065 78);
-  --primary-foreground: oklch(0.17 0 0);
-  --secondary: oklch(0.25 0 0);
-  --secondary-foreground: oklch(0.95 0.008 85);
-  --muted: oklch(0.25 0 0);
-  --muted-foreground: oklch(0.68 0.006 85);
-  --accent: oklch(0.25 0 0);
-  --accent-foreground: oklch(0.95 0.008 85);
+  /* Royal midnight navy foundation (#0F1219) with deep slate surfaces. */
+  --background: oklch(0.1824 0.0152 266.74);
+  --background-deep: oklch(0.1588 0.0137 264.08);
+  --foreground: oklch(0.9525 0.0099 87.47);
+  --card: oklch(0.2524 0.0304 264.97);
+  --card-foreground: oklch(0.9525 0.0099 87.47);
+  --popover: oklch(0.2524 0.0304 264.97);
+  --popover-foreground: oklch(0.9525 0.0099 87.47);
+  --primary: oklch(0.7346 0.0699 77.43);
+  --primary-foreground: oklch(0.1824 0.0152 266.74);
+  --secondary: oklch(0.2263 0.0252 263.87);
+  --secondary-foreground: oklch(0.9525 0.0099 87.47);
+  --muted: oklch(0.2263 0.0252 263.87);
+  --muted-foreground: oklch(0.6748 0.0272 263.27);
+  --accent: oklch(0.2926 0.0337 262.82);
+  --accent-foreground: oklch(0.9525 0.0099 87.47);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.95 0.008 85 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.72 0.065 78);
+  --border: oklch(0.9525 0.0099 87.47 / 12%);
+  --input: oklch(0.9525 0.0099 87.47 / 18%);
+  --ring: oklch(0.7346 0.0699 77.43);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -134,6 +137,10 @@
   }
   body {
     background-color: var(--color-background);
+    /* Soft warm light falling from above: keeps the espresso depth from reading flat. */
+    background-image: radial-gradient(115% 70% at 50% 0%, oklch(0.27 0.04 262 / 45%) 0%, oklch(0.19 0.015 265 / 0%) 62%);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
     color: var(--color-foreground);
     font-family: var(--font-sans);
   }

@@ -127,7 +127,7 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <div className="flex min-h-screen flex-col bg-background text-foreground">
+      <div className="flex min-h-screen flex-col text-foreground">
         <PortfolioNavigation />
         <main id="main-content" className="min-w-0 flex-1">
           <Outlet />
