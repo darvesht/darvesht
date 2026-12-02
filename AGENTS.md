@@ -32,3 +32,5 @@ use the editor.
 ## Portfolio
 - Content comes only from the user's CV; never invent experience or claims. Why: user requirement.
 - Obsidian Luxury theme (matte black, charcoal, champagne gold, ivory; Playfair Display + Inter), tokens in src/styles.css. Why: user-chosen design.
+- Use explicit single-column mobile grids with shrinkable children and wrapping navigation; this prevents intrinsic text widths from clipping the portfolio on phones.
+- Keep the same semantic palette in both color modes and respect reduced-motion preferences; this preserves the chosen visual identity and accessible interactions.

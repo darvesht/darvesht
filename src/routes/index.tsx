@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Button } from "@/components/ui/button";
 import portrait from "@/assets/darvesh_portrait.png.asset.json";
 
 export const Route = createFileRoute("/")({
@@ -8,6 +9,8 @@ export const Route = createFileRoute("/")({
       { name: "description", content: "Darvesh T, Data Entry Operator from Lakshadweep with 4+ years of experience in accurate data entry, record management and office operations." },
       { property: "og:title", content: "Darvesh T — Data Entry Operator" },
       { property: "og:description", content: "Accuracy, discipline and confidentiality — 4 years 8 months of data entry experience." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Index,
@@ -25,7 +28,7 @@ function Section({ id, eyebrow, title, children }: { id: string; eyebrow: string
     <section id={id} className="scroll-mt-8 border-t border-border">
       <div className="mx-auto max-w-7xl px-6 py-24 lg:px-10">
         <p className="flex items-center gap-4 text-[11px] uppercase tracking-[0.4em] text-muted-foreground"><span className="h-px w-10 bg-primary" />{eyebrow}</p>
-        <h2 className="mb-16 mt-6 max-w-3xl font-display text-5xl font-normal leading-tight sm:text-6xl">{title}</h2>
+        <h2 className="mb-12 mt-6 max-w-3xl font-display text-3xl font-normal leading-tight sm:text-5xl lg:text-6xl">{title}</h2>
         {children}
       </div>
     </section>
@@ -63,23 +66,23 @@ const certs = [
 function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <header className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10">
+      <header className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-6 py-6 lg:px-10">
         <span className="font-display text-xl italic">D<span className="text-primary">.</span>T</span>
-        <nav className="hidden gap-10 text-[11px] uppercase tracking-[0.3em] text-muted-foreground md:flex">
+        <nav aria-label="Main navigation" className="flex w-full flex-wrap gap-x-5 gap-y-1 text-[11px] uppercase tracking-[0.2em] text-muted-foreground md:w-auto lg:gap-x-10">
           {["About", "Skills", "Experience", "Education", "Contact"].map((n) => (
-            <a key={n} href={`#${n.toLowerCase()}`} className="transition-colors hover:text-foreground">{n}</a>
+            <Button asChild variant="ghost" key={n} className="h-11 rounded-none px-0 text-[11px] font-normal uppercase tracking-[0.2em] hover:bg-transparent hover:text-foreground"><a href={`#${n.toLowerCase()}`}>{n}</a></Button>
           ))}
         </nav>
       </header>
 
-      <main>
-        <section className="relative overflow-hidden">
-          <div className="mx-auto grid max-w-7xl items-end gap-10 px-6 pb-24 pt-6 lg:grid-cols-12 lg:px-10">
-            <div className="relative z-10 lg:col-span-6 lg:pb-16 animate-in fade-in slide-in-from-bottom-8 duration-1000">
+      <main id="main-content">
+        <section aria-label="Darvesh T portfolio" className="relative overflow-hidden">
+          <div className="mx-auto grid max-w-7xl grid-cols-1 items-end gap-10 px-6 pb-16 pt-6 lg:grid-cols-12 lg:px-10 lg:pb-24">
+            <div className="relative z-10 min-w-0 lg:col-span-6 lg:pb-16 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-8 duration-1000">
               <p className="mb-10 flex items-center gap-4 text-[11px] uppercase tracking-[0.4em] text-muted-foreground">
                 <span className="h-px w-12 bg-primary" /> Lakshadweep · India
               </p>
-              <h1 className="font-display text-[clamp(3.25rem,8.2vw,7rem)] font-normal leading-[0.95] tracking-tight">
+              <h1 className="whitespace-nowrap font-display text-5xl font-normal leading-[1.05] sm:text-7xl lg:text-[5rem] xl:text-[6rem]">
                 Darvesh <span className="italic text-primary">T.</span>
               </h1>
               <h2 className="mt-10 text-sm uppercase tracking-[0.35em] text-foreground/80">Data Entry Operator</h2>
@@ -88,22 +91,22 @@ function Index() {
                 operations — delivered with discipline and confidentiality.
               </p>
               <div className="mt-12 flex flex-wrap items-center gap-8">
-                <a href="#experience" className="group inline-flex items-center gap-3 border-b border-primary pb-2 text-sm uppercase tracking-[0.25em] text-foreground transition-colors hover:text-primary">
+                <Button asChild variant="ghost" className="group h-11 rounded-none border-b border-primary px-0 text-sm font-normal uppercase tracking-[0.25em] hover:bg-transparent hover:text-primary"><a href="#experience">
                   View My Work <span className="transition-transform group-hover:translate-x-1">→</span>
-                </a>
-                <a href="#contact" className="text-sm uppercase tracking-[0.25em] text-muted-foreground transition-colors hover:text-foreground">Contact Me</a>
+                </a></Button>
+                <Button asChild variant="ghost" className="h-11 rounded-none px-0 text-sm font-normal uppercase tracking-[0.25em] text-muted-foreground hover:bg-transparent hover:text-foreground"><a href="#contact">Contact Me</a></Button>
               </div>
-              <dl className="mt-16 flex gap-12">
+              <dl className="mt-12 grid grid-cols-3 gap-4 lg:mt-16 lg:gap-8">
                 {stats.map((s) => (
                   <div key={s.label}>
                     <dt className="font-display text-3xl">{s.value}</dt>
-                    <dd className="mt-1 text-[11px] uppercase tracking-[0.2em] text-muted-foreground">{s.label}</dd>
+                    <dd className="mt-1 break-words text-[11px] uppercase tracking-normal text-muted-foreground sm:tracking-[0.1em]">{s.label}</dd>
                   </div>
                 ))}
               </dl>
             </div>
 
-            <figure className="relative lg:col-span-6 animate-in fade-in duration-1000">
+            <figure className="relative min-w-0 lg:col-span-6 motion-safe:animate-in motion-safe:fade-in duration-1000">
               <div className="absolute -right-6 -top-6 hidden h-40 w-40 border-r border-t border-primary/60 lg:block" aria-hidden />
               <div className="relative aspect-[4/5] overflow-hidden bg-card">
                 <img
@@ -200,13 +203,13 @@ function Index() {
         </Section>
 
         <Section id="contact" eyebrow="05 — Contact" title="Let’s work together">
-          <div className="grid gap-6 sm:grid-cols-3">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
             {[
               { label: "Email", value: "daru94730@gmail.com", href: "mailto:daru94730@gmail.com" },
               { label: "Phone", value: "+91 9188559712", href: "tel:+919188559712" },
               { label: "Location", value: "Lakshadweep, India" },
             ].map((c) => (
-              <div key={c.label} className="border border-border p-8">
+              <div key={c.label} className="min-w-0 border-t border-border py-6">
                 <p className="text-xs uppercase tracking-[0.25em] text-primary">{c.label}</p>
                 {c.href ? (
                   <a href={c.href} className="mt-3 block break-words font-display text-2xl hover:text-primary">{c.value}</a>
@@ -216,7 +219,7 @@ function Index() {
               </div>
             ))}
           </div>
-          <a href="mailto:daru94730@gmail.com" className="mt-10 inline-block border border-primary px-8 py-4 uppercase tracking-[0.25em] text-primary hover:bg-primary hover:text-primary-foreground text-sm transition-colors">Send me an email</a>
+          <Button asChild variant="outline" className="mt-10 h-auto max-w-full whitespace-normal rounded-none border-primary px-6 py-4 text-center text-sm font-normal uppercase tracking-[0.2em] text-primary hover:bg-primary hover:text-primary-foreground"><a href="mailto:daru94730@gmail.com">Send me an email</a></Button>
         </Section>
       </main>
       <footer className="border-t border-border py-8 text-center text-xs text-muted-foreground">© Darvesh T</footer>
