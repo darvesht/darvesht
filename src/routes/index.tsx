@@ -79,9 +79,8 @@ function Index() {
               <p className="mb-10 flex items-center gap-4 text-[11px] uppercase tracking-[0.4em] text-muted-foreground">
                 <span className="h-px w-12 bg-primary" /> Lakshadweep · India
               </p>
-              <h1 className="font-display text-[clamp(4.5rem,11vw,10rem)] font-normal leading-[0.85] tracking-tight">
-                Darvesh
-                <span className="block pl-[0.6em] italic text-primary">T.</span>
+              <h1 className="font-display text-[clamp(3.25rem,8.2vw,7rem)] font-normal leading-[0.95] tracking-tight">
+                Darvesh <span className="italic text-primary">T.</span>
               </h1>
               <h2 className="mt-10 text-sm uppercase tracking-[0.35em] text-foreground/80">Data Entry Operator</h2>
               <p className="mt-6 max-w-md leading-relaxed text-muted-foreground">
