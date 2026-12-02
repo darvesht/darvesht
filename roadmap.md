@@ -11,3 +11,8 @@
 - [x] Add coordinated colorful 3D sculptures to every page.
 - [x] Refine the page layouts and preserve CV content and navigation.
 - [x] Verify all scenes, motion, desktop/mobile layouts and routing.
+
+# AI design advisor
+- [x] Add page and visual-style inputs with AI-generated palettes and 3D design directions.
+- [x] Connect AI Gateway securely and handle loading and failures.
+- [x] Verify real suggestions, mobile layout, and tests.
