@@ -20,3 +20,7 @@
 # D T 3D artwork
 - [x] Replace the shared abstract sculptures with ivory and champagne 3D D T lettering.
 - [x] Verify all pages, desktop/mobile framing, and reduced motion.
+
+# Full-detail page layouts
+- [x] Expand portfolio details into wider, fuller page layouts without adding claims.
+- [x] Verify readability and complete details on desktop and phone.

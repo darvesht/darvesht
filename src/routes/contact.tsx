@@ -17,13 +17,13 @@ export const Route = createFileRoute("/contact")({
 function ContactPage() {
   return (
         <Section id="contact" eyebrow="05 — Contact" title="Let’s work together">
-          <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+          <div className="contact-details grid grid-cols-1">
             {[
               { label: "Email", value: "daru94730@gmail.com", href: "mailto:daru94730@gmail.com" },
               { label: "Phone", value: "+91 9188559712", href: "tel:+919188559712" },
               { label: "Location", value: "Lakshadweep, India" },
             ].map((c) => (
-              <div key={c.label} className="min-w-0 border-t border-border py-6">
+              <div key={c.label} className="min-w-0 border-t border-border py-8 lg:grid lg:grid-cols-[240px_minmax(0,1fr)] lg:items-center">
                 <p className="text-xs uppercase tracking-[0.25em] text-primary">{c.label}</p>
                 {c.href ? (
                   <a href={c.href} className="mt-3 block break-words font-display text-2xl hover:text-primary">{c.value}</a>
