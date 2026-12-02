@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio
+- Content comes only from the user's CV; never invent experience or claims. Why: user requirement.
+- Dark charcoal + gold palette with Cormorant Garamond/Inter, tokens in src/styles.css. Why: matches the portrait backdrop.
