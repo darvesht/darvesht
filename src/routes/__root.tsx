@@ -10,6 +10,7 @@ import {
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 import { Button } from "@/components/ui/button";
+import { PortfolioNavigation } from "@/components/portfolio/navigation";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -126,8 +127,13 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+      <div className="flex min-h-screen flex-col bg-background text-foreground">
+        <PortfolioNavigation />
+        <main id="main-content" className="min-w-0 flex-1">
+          <Outlet />
+        </main>
+        <footer className="border-t border-border py-8 text-center text-xs text-muted-foreground">© Darvesh T</footer>
+      </div>
     </QueryClientProvider>
   );
 }
