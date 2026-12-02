@@ -24,8 +24,8 @@ function Section({ id, eyebrow, title, children }: { id: string; eyebrow: string
   return (
     <section id={id} className="scroll-mt-8 border-t border-border">
       <div className="mx-auto max-w-7xl px-6 py-24 lg:px-10">
-        <p className="text-xs uppercase tracking-[0.3em] text-primary">{eyebrow}</p>
-        <h2 className="mb-12 mt-4 font-display text-4xl sm:text-5xl">{title}</h2>
+        <p className="flex items-center gap-4 text-[11px] uppercase tracking-[0.4em] text-muted-foreground"><span className="h-px w-10 bg-primary" />{eyebrow}</p>
+        <h2 className="mb-16 mt-6 max-w-3xl font-display text-5xl font-normal leading-tight sm:text-6xl">{title}</h2>
         {children}
       </div>
     </section>
@@ -64,8 +64,8 @@ function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <header className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10">
-        <span className="font-display text-xl tracking-wide">Darvesh<span className="text-primary">.</span>T</span>
-        <nav className="hidden gap-8 text-sm text-muted-foreground md:flex">
+        <span className="font-display text-xl italic">D<span className="text-primary">.</span>T</span>
+        <nav className="hidden gap-10 text-[11px] uppercase tracking-[0.3em] text-muted-foreground md:flex">
           {["About", "Skills", "Experience", "Education", "Contact"].map((n) => (
             <a key={n} href={`#${n.toLowerCase()}`} className="transition-colors hover:text-foreground">{n}</a>
           ))}
@@ -73,49 +73,54 @@ function Index() {
       </header>
 
       <main>
-        <section className="relative mx-auto grid max-w-7xl items-center gap-12 px-6 pb-20 pt-8 lg:grid-cols-[1.1fr_1fr] lg:px-10 lg:pt-12">
-          <div className="animate-in fade-in slide-in-from-bottom-6 duration-700">
-            <p className="mb-6 flex items-center gap-3 text-xs uppercase tracking-[0.3em] text-primary">
-              <span className="h-px w-10 bg-primary" /> Portfolio · Lakshadweep, India
-            </p>
-            <h1 className="font-display text-6xl leading-[0.95] sm:text-7xl lg:text-8xl">
-              Darvesh <em className="text-primary">T</em>
-            </h1>
-            <h2 className="mt-5 text-2xl font-light text-foreground/90 sm:text-3xl">Data Entry Operator</h2>
-            <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground">
-              Detail-oriented professional with 4 years and 8 months of experience in accurate data entry,
-              record management, document handling and office operations — committed to accuracy and confidentiality.
-            </p>
-            <div className="mt-10 flex flex-wrap gap-4">
-              <a href="#experience" className="rounded-full bg-primary px-7 py-3 text-sm font-medium text-primary-foreground transition-transform hover:-translate-y-0.5">View My Work</a>
-              <a href="#contact" className="rounded-full border border-border px-7 py-3 text-sm font-medium transition-colors hover:bg-secondary">Contact Me</a>
-            </div>
-            <dl className="mt-14 grid max-w-md grid-cols-3 gap-6 border-t border-border pt-8">
-              {stats.map((s) => (
-                <div key={s.label}>
-                  <dt className="font-display text-3xl text-foreground">{s.value}</dt>
-                  <dd className="mt-1 text-xs text-muted-foreground">{s.label}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-
-          <div className="relative animate-in fade-in zoom-in-95 duration-1000">
-            <div className="absolute -inset-4 rounded-sm border border-primary/30" aria-hidden />
-            <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-card">
-              <img
-                src={portrait.url}
-                alt="Portrait of Darvesh T in a black suit"
-                width={1020}
-                height={816}
-                className="h-full w-full object-cover object-[50%_20%]"
-                fetchPriority="high"
-              />
-              <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-background/90 to-transparent p-6">
-                <p className="text-xs uppercase tracking-[0.25em] text-primary">Darvesh T</p>
-                <p className="mt-1 text-sm text-foreground/80">Kavaratti, Lakshadweep</p>
+        <section className="relative overflow-hidden">
+          <div className="mx-auto grid max-w-7xl items-end gap-10 px-6 pb-24 pt-6 lg:grid-cols-12 lg:px-10">
+            <div className="relative z-10 lg:col-span-6 lg:pb-16 animate-in fade-in slide-in-from-bottom-8 duration-1000">
+              <p className="mb-10 flex items-center gap-4 text-[11px] uppercase tracking-[0.4em] text-muted-foreground">
+                <span className="h-px w-12 bg-primary" /> Lakshadweep · India
+              </p>
+              <h1 className="font-display text-[clamp(4.5rem,11vw,10rem)] font-normal leading-[0.85] tracking-tight">
+                Darvesh
+                <span className="block pl-[0.6em] italic text-primary">T.</span>
+              </h1>
+              <h2 className="mt-10 text-sm uppercase tracking-[0.35em] text-foreground/80">Data Entry Operator</h2>
+              <p className="mt-6 max-w-md leading-relaxed text-muted-foreground">
+                4 years and 8 months of accurate data entry, record management, document handling and office
+                operations — delivered with discipline and confidentiality.
+              </p>
+              <div className="mt-12 flex flex-wrap items-center gap-8">
+                <a href="#experience" className="group inline-flex items-center gap-3 border-b border-primary pb-2 text-sm uppercase tracking-[0.25em] text-foreground transition-colors hover:text-primary">
+                  View My Work <span className="transition-transform group-hover:translate-x-1">→</span>
+                </a>
+                <a href="#contact" className="text-sm uppercase tracking-[0.25em] text-muted-foreground transition-colors hover:text-foreground">Contact Me</a>
               </div>
+              <dl className="mt-16 flex gap-12">
+                {stats.map((s) => (
+                  <div key={s.label}>
+                    <dt className="font-display text-3xl">{s.value}</dt>
+                    <dd className="mt-1 text-[11px] uppercase tracking-[0.2em] text-muted-foreground">{s.label}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
+
+            <figure className="relative lg:col-span-6 animate-in fade-in duration-1000">
+              <div className="absolute -right-6 -top-6 hidden h-40 w-40 border-r border-t border-primary/60 lg:block" aria-hidden />
+              <div className="relative aspect-[4/5] overflow-hidden bg-card">
+                <img
+                  src={portrait.url}
+                  alt="Portrait of Darvesh T in a black suit"
+                  width={1020}
+                  height={816}
+                  fetchPriority="high"
+                  className="h-full w-full scale-105 object-cover object-[50%_15%] grayscale-[35%] contrast-110 transition-transform duration-[2000ms] hover:scale-100"
+                />
+              </div>
+              <figcaption className="mt-5 flex justify-between text-[11px] uppercase tracking-[0.3em] text-muted-foreground">
+                <span>Portfolio</span><span>Kavaratti</span>
+              </figcaption>
+              <span className="absolute -left-10 top-1/2 hidden -translate-y-1/2 -rotate-90 text-[11px] uppercase tracking-[0.5em] text-primary xl:block">Since 2021</span>
+            </figure>
           </div>
         </section>
 
@@ -145,9 +150,9 @@ function Index() {
             {skills.map((g) => (
               <div key={g.title} className="bg-background p-8 transition-colors hover:bg-card">
                 <h3 className="font-display text-2xl">{g.title}</h3>
-                <ul className="mt-5 flex flex-wrap gap-2">
+                <ul className="mt-5 flex flex-wrap gap-x-2 gap-y-3">
                   {g.items.map((i) => (
-                    <li key={i} className="rounded-full border border-border px-3 py-1 text-sm text-foreground/80">{i}</li>
+                    <li key={i} className="border-b border-border pb-1 pr-4 text-sm text-foreground/80">{i}</li>
                   ))}
                 </ul>
               </div>
@@ -185,7 +190,7 @@ function Index() {
               <p className="mb-4 text-xs uppercase tracking-[0.25em] text-primary">Certifications</p>
               <ul className="space-y-4">
                 {certs.map((c) => (
-                  <li key={c.name} className="border border-border bg-card p-6">
+                  <li key={c.name} className="border-l border-primary/60 py-2 pl-6">
                     <h3 className="font-display text-xl">{c.name}</h3>
                     <p className="mt-1 text-sm text-muted-foreground">{c.org} · {c.date}</p>
                   </li>
@@ -212,7 +217,7 @@ function Index() {
               </div>
             ))}
           </div>
-          <a href="mailto:daru94730@gmail.com" className="mt-10 inline-block rounded-full bg-primary px-8 py-3 text-sm font-medium text-primary-foreground">Send me an email</a>
+          <a href="mailto:daru94730@gmail.com" className="mt-10 inline-block border border-primary px-8 py-4 uppercase tracking-[0.25em] text-primary hover:bg-primary hover:text-primary-foreground text-sm transition-colors">Send me an email</a>
         </Section>
       </main>
       <footer className="border-t border-border py-8 text-center text-xs text-muted-foreground">© Darvesh T</footer>

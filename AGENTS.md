@@ -31,4 +31,4 @@ use the editor.
 
 ## Portfolio
 - Content comes only from the user's CV; never invent experience or claims. Why: user requirement.
-- Dark charcoal + gold palette with Cormorant Garamond/Inter, tokens in src/styles.css. Why: matches the portrait backdrop.
+- Obsidian Luxury theme (matte black, charcoal, champagne gold, ivory; Playfair Display + Inter), tokens in src/styles.css. Why: user-chosen design.
