@@ -4,7 +4,6 @@ import { useRef, useState } from "react";
 import { ArrowUpRight, Check, Copy, LoaderCircle, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
-import { Sculpture } from "@/components/portfolio/sculpture";
 import { designBriefSchema, portfolioPages, type DesignSuggestion } from "@/lib/design-advisor";
 import { suggestDesign } from "@/lib/design-advisor.functions";
 
@@ -54,7 +53,6 @@ function DesignAdvisorPage() {
   return (
     <section className="border-t border-border">
       <div className="advisor-heading relative overflow-hidden">
-        <Sculpture kind="about" />
         <div className="relative mx-auto max-w-7xl px-6 py-12 lg:px-10">
           <p className="text-xs uppercase tracking-[0.2em] text-sculpture-teal">06 — Creative studio</p>
           <h1 className="mt-5 max-w-xl font-display text-4xl leading-tight sm:text-5xl lg:text-6xl">Your design<br /><span className="italic text-primary">direction.</span></h1>
