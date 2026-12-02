@@ -12,7 +12,6 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
-import { Route as DesignAdvisorRouteImport } from './routes/design-advisor'
 import { Route as EducationRouteImport } from './routes/education'
 import { Route as ExperienceRouteImport } from './routes/experience'
 import { Route as SkillsRouteImport } from './routes/skills'
@@ -30,11 +29,6 @@ const AboutRoute = AboutRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DesignAdvisorRoute = DesignAdvisorRouteImport.update({
-  id: '/design-advisor',
-  path: '/design-advisor',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EducationRoute = EducationRouteImport.update({
@@ -57,7 +51,6 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
-  '/design-advisor': typeof DesignAdvisorRoute
   '/education': typeof EducationRoute
   '/experience': typeof ExperienceRoute
   '/skills': typeof SkillsRoute
@@ -66,7 +59,6 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
-  '/design-advisor': typeof DesignAdvisorRoute
   '/education': typeof EducationRoute
   '/experience': typeof ExperienceRoute
   '/skills': typeof SkillsRoute
@@ -76,7 +68,6 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
-  '/design-advisor': typeof DesignAdvisorRoute
   '/education': typeof EducationRoute
   '/experience': typeof ExperienceRoute
   '/skills': typeof SkillsRoute
@@ -84,28 +75,14 @@ export interface FileRoutesById {
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    | '/'
-    | '/about'
-    | '/contact'
-    | '/design-advisor'
-    | '/education'
-    | '/experience'
-    | '/skills'
+    '/' | '/about' | '/contact' | '/education' | '/experience' | '/skills'
   fileRoutesByTo: FileRoutesByTo
-  to:
-    | '/'
-    | '/about'
-    | '/contact'
-    | '/design-advisor'
-    | '/education'
-    | '/experience'
-    | '/skills'
+  to: '/' | '/about' | '/contact' | '/education' | '/experience' | '/skills'
   id:
     | '__root__'
     | '/'
     | '/about'
     | '/contact'
-    | '/design-advisor'
     | '/education'
     | '/experience'
     | '/skills'
@@ -115,7 +92,6 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
-  DesignAdvisorRoute: typeof DesignAdvisorRoute
   EducationRoute: typeof EducationRoute
   ExperienceRoute: typeof ExperienceRoute
   SkillsRoute: typeof SkillsRoute
@@ -142,13 +118,6 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/design-advisor': {
-      id: '/design-advisor'
-      path: '/design-advisor'
-      fullPath: '/design-advisor'
-      preLoaderRoute: typeof DesignAdvisorRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/education': {
@@ -179,7 +148,6 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
-  DesignAdvisorRoute: DesignAdvisorRoute,
   EducationRoute: EducationRoute,
   ExperienceRoute: ExperienceRoute,
   SkillsRoute: SkillsRoute,

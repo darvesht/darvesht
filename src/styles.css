@@ -171,8 +171,6 @@
 .skill-grid > div:nth-child(4) { border-top: 2px solid var(--primary); }
 .portrait-surface { transform: perspective(1200px) rotateY(-7deg) rotateX(2deg); box-shadow: var(--shadow-sculpture); transition: transform 800ms ease; border-bottom: 3px solid var(--sculpture-teal); }
 .portrait-surface:hover { transform: perspective(1200px) rotateY(0) rotateX(0); }
-.advisor-heading { min-height: 260px; }
-.advisor-swatch { background-color: var(--palette-color, var(--secondary)); }
 @media (max-width: 767px) {
 }
 @media (max-width: 767px) {

@@ -8,7 +8,6 @@ const pages = [
   { label: "Experience", to: "/experience" },
   { label: "Education", to: "/education" },
   { label: "Contact", to: "/contact" },
-  { label: "AI Studio", to: "/design-advisor" },
 ] as const;
 
 export function PortfolioNavigation() {
