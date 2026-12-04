@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { AboutPage } from "@/components/portfolio/about-section";
 import { SkillsPage } from "@/components/portfolio/skills-section";
@@ -6,6 +7,7 @@ import { ExperiencePage } from "@/components/portfolio/experience-section";
 import { EducationPage } from "@/components/portfolio/education-section";
 import { ContactPage } from "@/components/portfolio/contact-section";
 import portrait from "@/assets/darvesh_portrait.png.asset.json";
+import cv from "@/assets/darvesh_cv.pdf.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -46,6 +48,11 @@ function Index() {
                 operations — delivered with discipline and confidentiality.
               </p>
               <div className="mt-12 flex flex-wrap items-center gap-8">
+                <Button asChild className="group h-12 rounded-sm border border-primary px-6 text-xs font-medium uppercase shadow-none transition-colors hover:bg-primary/90">
+                  <a href={cv.url} download="Darvesh_T_CV.pdf">
+                    Download CV <Download aria-hidden="true" className="transition-transform motion-safe:group-hover:translate-y-0.5" />
+                  </a>
+                </Button>
                 <Button asChild variant="ghost" className="group h-11 rounded-none border-b border-primary px-0 text-sm font-normal uppercase tracking-[0.25em] hover:bg-transparent hover:text-primary"><a href="#experience">
                   View My Work <span className="transition-transform group-hover:translate-x-1">→</span>
                 </a></Button>

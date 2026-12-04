@@ -37,6 +37,8 @@ use the editor.
 
 - Reuse portfolio section components on the continuous homepage and existing leaf routes; main navigation targets homepage anchors so visitors can scroll through all content while old page URLs remain available.
 
+- Serve the uploaded CV through a Lovable asset pointer and a same-origin download link on the homepage; this preserves the original PDF and supports direct visitor downloads.
+
 - No 3D sculptures or Three.js on any page; the user asked to remove all 3D design.
 
 - Keep the visitor design advisor as a public, validated server function that consumes AI Gateway streaming to completion and returns schema-checked suggestions without mutating portfolio content; this allows visitors to explore concepts without exposing credentials or changing the site.
