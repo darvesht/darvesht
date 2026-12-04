@@ -35,7 +35,7 @@ use the editor.
 - Use explicit single-column mobile grids with shrinkable children and wrapping navigation; this prevents intrinsic text widths from clipping the portfolio on phones.
 - Keep the same semantic palette in both color modes and respect reduced-motion preferences; this preserves the chosen visual identity and accessible interactions.
 
-- Keep portfolio sections in separate leaf routes with page-specific metadata; share navigation and footer around the root Outlet so every page stays navigable.
+- Reuse portfolio section components on the continuous homepage and existing leaf routes; main navigation targets homepage anchors so visitors can scroll through all content while old page URLs remain available.
 
 - No 3D sculptures or Three.js on any page; the user asked to remove all 3D design.
 

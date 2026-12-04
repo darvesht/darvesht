@@ -1,5 +1,10 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
+import { AboutPage } from "@/components/portfolio/about-section";
+import { SkillsPage } from "@/components/portfolio/skills-section";
+import { ExperiencePage } from "@/components/portfolio/experience-section";
+import { EducationPage } from "@/components/portfolio/education-section";
+import { ContactPage } from "@/components/portfolio/contact-section";
 import portrait from "@/assets/darvesh_portrait.png.asset.json";
 
 export const Route = createFileRoute("/")({
@@ -25,7 +30,8 @@ const stats = [
 
 function Index() {
   return (
-        <section aria-label="Darvesh T portfolio" className="home-portfolio relative overflow-hidden border-t border-border">
+        <>
+        <section id="home" aria-label="Darvesh T portfolio" className="home-portfolio relative overflow-hidden border-t border-border">
           <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-6 pb-16 pt-6 lg:grid-cols-12 lg:px-10 lg:pb-24">
             <div className="relative z-10 min-w-0 lg:col-span-7 lg:pb-16 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-8 duration-1000">
               <p className="mb-10 flex items-center gap-4 text-[11px] uppercase tracking-[0.4em] text-muted-foreground">
@@ -40,10 +46,10 @@ function Index() {
                 operations — delivered with discipline and confidentiality.
               </p>
               <div className="mt-12 flex flex-wrap items-center gap-8">
-                <Button asChild variant="ghost" className="group h-11 rounded-none border-b border-primary px-0 text-sm font-normal uppercase tracking-[0.25em] hover:bg-transparent hover:text-primary"><Link to="/experience">
+                <Button asChild variant="ghost" className="group h-11 rounded-none border-b border-primary px-0 text-sm font-normal uppercase tracking-[0.25em] hover:bg-transparent hover:text-primary"><a href="#experience">
                   View My Work <span className="transition-transform group-hover:translate-x-1">→</span>
-                </Link></Button>
-                <Button asChild variant="ghost" className="h-11 rounded-none px-0 text-sm font-normal uppercase tracking-[0.25em] text-muted-foreground hover:bg-transparent hover:text-foreground"><Link to="/contact">Contact Me</Link></Button>
+                </a></Button>
+                <Button asChild variant="ghost" className="h-11 rounded-none px-0 text-sm font-normal uppercase tracking-[0.25em] text-muted-foreground hover:bg-transparent hover:text-foreground"><a href="#contact">Contact Me</a></Button>
               </div>
               <dl className="mt-12 grid grid-cols-3 gap-4 lg:mt-16 lg:gap-8">
                 {stats.map((s) => (
@@ -74,6 +80,12 @@ function Index() {
             </figure>
           </div>
         </section>
+        <AboutPage />
+        <SkillsPage />
+        <ExperiencePage />
+        <EducationPage />
+        <ContactPage />
+        </>
 
   );
 }

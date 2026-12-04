@@ -16,3 +16,7 @@
 - [x] Add page and visual-style inputs with AI-generated palettes and 3D design directions.
 - [x] Connect AI Gateway securely and handle loading and failures.
 - [x] Verify real suggestions, mobile layout, and tests.
+
+# Scrolling portfolio
+- [x] Combine all CV sections on the homepage and link menu items to their anchors.
+- [x] Verify scrolling, navigation and desktop/mobile layouts.

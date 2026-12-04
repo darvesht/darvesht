@@ -2,12 +2,12 @@ import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 
 const pages = [
-  { label: "Home", to: "/" },
-  { label: "About", to: "/about" },
-  { label: "Skills", to: "/skills" },
-  { label: "Experience", to: "/experience" },
-  { label: "Education", to: "/education" },
-  { label: "Contact", to: "/contact" },
+  { label: "Home", hash: "home" },
+  { label: "About", hash: "about" },
+  { label: "Skills", hash: "skills" },
+  { label: "Experience", hash: "experience" },
+  { label: "Education", hash: "education" },
+  { label: "Contact", hash: "contact" },
 ] as const;
 
 export function PortfolioNavigation() {
@@ -17,9 +17,9 @@ export function PortfolioNavigation() {
         <Link to="/" aria-label="Darvesh T home">Darvesh <span className="italic text-primary">T.</span></Link>
       </Button>
       <nav aria-label="Main navigation" className="flex w-full min-w-0 flex-wrap gap-x-5 gap-y-1 text-[11px] uppercase text-muted-foreground md:w-auto lg:gap-x-8">
-        {pages.map(({ label, to }) => (
-          <Button asChild variant="ghost" key={to} className="h-11 rounded-none border-b border-transparent px-0 text-[11px] font-normal uppercase tracking-[0.2em] hover:bg-transparent hover:text-foreground">
-            <Link to={to} activeOptions={{ exact: true }} activeProps={{ className: "border-primary text-primary", "aria-current": "page" }}>{label}</Link>
+        {pages.map(({ label, hash }) => (
+          <Button asChild variant="ghost" key={hash} className="h-11 rounded-none border-b border-transparent px-0 text-[11px] font-normal uppercase tracking-[0.2em] hover:bg-transparent hover:text-foreground">
+            <Link to="/" hash={hash}>{label}</Link>
           </Button>
         ))}
       </nav>
